@@ -36,12 +36,12 @@
 	"homepage": "https://leturgero.web-runes.dev",
 	"license": "MIT",
 	"devDependencies": {
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
 		"typescript": "7.0.2"
 	},
 	"dependencies": {
 		"@capsizecss/unpack": "^4.0.1",
-		"@clack/prompts": "^1.8.1",
+		"@clack/prompts": "^1.9.0",
 		"am-i-vibing": "^0.5.0",
 		"fuse.js": "^7.5.0",
 		"unifont": "^1.0.3"
